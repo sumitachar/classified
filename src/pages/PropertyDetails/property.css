@@ -1,0 +1,888 @@
+/* Updated Navigation Tabs - Sticky & Centered */
+.nav-tabs-custom-container {
+  position: sticky;
+  top: 0;
+  z-index: 1020;
+  background: white;
+  padding: 15px 0;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.nav-tabs-custom {
+  border-bottom: 2px solid #dee2e6;
+  display: inline-flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  white-space: nowrap;
+  scrollbar-width: none;
+  /* For Firefox */
+  -ms-overflow-style: none;
+  /* For IE and Edge */
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.nav-tabs-custom::-webkit-scrollbar {
+  display: none;
+}
+
+.nav-tabs-custom .nav-link {
+  border: none;
+  color: #6c757d;
+  font-weight: 600;
+  padding: 12px 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+  transition: all 0.3s ease;
+  margin: 0 5px;
+}
+
+.nav-tabs-custom .nav-link.active {
+  color: #0d6efd;
+  background-color: transparent;
+  font-weight: bold;
+}
+
+.nav-tabs-custom .nav-link:hover:not(.active) {
+  color: #0d6efd;
+  background-color: rgba(13, 110, 253, 0.05);
+  border-radius: 4px;
+}
+.property-info-card {
+  background: var(--card-bg-color);
+  /* box-shadow: 0 0 70px var(--shadow-color); */
+}
+
+.property-title {
+  color: var(--header-text-color);
+}
+.property-title i {
+  background: var(--navbar-active-gradient-color);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.text-muted {
+  color: var(--disable-bg-color) !important;
+}
+.highlight-item {
+  width: 100%;
+  background: var(--secondary-background-color);
+}
+
+.highlight-item .icon {
+  background: var(--price-color);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.badge {
+  background: var(--price-color);
+  color: var(--text-color);
+}
+
+.contact-button {
+  height: 2.5rem;
+  border-radius: 5px;
+  width: 10rem;
+  border: none !important;
+}
+
+.share-button {
+  background: var(--secondary-button-color) !important;
+  color: var(--secondary-button-text-color);
+  border: 1px solid var(--button-border-color) !important;
+  height: 2.5rem;
+  border-radius: 5px;
+  width: 10rem;
+}
+
+/* Slider styles (unchanged) */
+.property-slider {
+  margin-bottom: 30px;
+}
+
+.slider-item {
+  padding: 5px;
+}
+
+.slider-item img {
+  width: 100%;
+  height: 15vh;
+  object-fit: cover;
+}
+
+.video-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  /* 16:9 aspect ratio */
+  height: 0;
+  overflow: hidden;
+}
+
+.video-container video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Customize slider arrows and dots */
+.slick-prev:before,
+.slick-next:before {
+  color: #000;
+}
+
+.slick-dots li button:before {
+  font-size: 12px;
+}
+
+.text-dark-blue {
+  color: #003366;
+}
+
+.text-dark-yellow {
+  color: #b8860b;
+  /* Dark goldenrod */
+  font-weight: bold;
+  /* Makes text bold */
+}
+
+/* Description Box (unchanged) */
+.description-box {
+  /* background-color: #f8f9fa; */
+  border-radius: 8px;
+  padding: 25px;
+  margin-bottom: 30px;
+  position: relative;
+}
+
+.description-box h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.description-box p {
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.brochure-btn {
+  background-color: #0d6efd;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s;
+}
+
+.brochure-btn:hover {
+  background-color: #0b5ed7;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Visual Showcase (unchanged) */
+.visual-showcase {
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.visual-showcase::before {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 3px;
+  background-color: #0d6efd;
+  margin-right: 15px;
+}
+
+/* Image Gallery Styles (unchanged) */
+.image-gallery {
+  padding: 20px;
+}
+
+.gallery-thumbnail {
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  margin-bottom: 10px;
+  border: 1px solid #eee;
+}
+
+.gallery-thumbnail:hover {
+  transform: scale(1.03);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.section-content {
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+/* Modal Styles (unchanged) */
+.modal-content {
+  border-radius: 0;
+  border: none;
+}
+
+.modal-header {
+  border: none;
+  padding: 10px 20px;
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  background-color: rgba(0, 0, 0, 0.3);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.carousel-item img {
+  max-height: 70vh;
+  object-fit: contain;
+}
+
+.sticky-tabs-container {
+  position: sticky;
+  top: 80px;
+  z-index: 100;
+  background: #efefef;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.nav-tabs-custom {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  white-space: nowrap;
+  border-bottom: none;
+}
+
+/* Optional: Style adjustments for the tabs */
+.nav-tabs-custom .nav-item {
+  margin: 0 0.25rem;
+}
+
+.nav-tabs-custom .nav-link {
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Optional: Remove the default bottom border from Bootstrap tabs */
+.nav-tabs {
+  border-bottom: none;
+}
+
+.fancybox-card:hover .fancy-img {
+  transform: scale(1.05);
+}
+
+.fancybox-card:hover .card-overlay {
+  opacity: 1;
+}
+
+.col-6 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+
+/* @@@@@@ Amenity */
+/* AmenitiesItems.css */
+.amenities-container {
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.amenities-title {
+  font-size: 1.8rem;
+  margin-bottom: 1.5rem;
+  color: #0d47a1;
+  text-align: center;
+  font-weight: 600;
+  background: linear-gradient(90deg, #1976d2, #4fc3f7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 2rem;
+  width: 100%;
+}
+
+@keyframes fadeInOnly {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.amenity-card {
+  background: var(--gradient-golden);
+  padding: 18px 16px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* height: 7rem; */
+  overflow: hidden;
+  position: relative;
+
+  /* initial transform and opacity */
+  opacity: 0;
+  transform: translateY(0); /* clean base */
+
+  animation: fadeInOnly 0.4s ease-out forwards;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.amenity-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  z-index: 2;
+}
+
+.amenity-icon {
+  display: inline-block;
+  font-weight: 500;
+  color: #573030;
+  background-clip: text;
+}
+
+.item-number {
+  font-weight: 900;
+  margin-right: 2px;
+  color: #01579b;
+  min-width: 2rem;
+  font-size: 1.2rem;
+  z-index: 2;
+}
+
+.item-name {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: #000000;
+  font-weight: 500;
+  font-size: 1.1rem;
+  z-index: 2;
+}
+
+.water-effect {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 0%;
+  background: rgba(255, 255, 255, 0.3);
+  animation: waterFill 1.2s ease-out forwards;
+  animation-delay: 0.3s;
+  border-radius: 0 0 8px 8px;
+}
+
+@keyframes waterRise {
+  0% {
+    transform: translateY(20px) scale(0.95);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes waterFill {
+  0% {
+    height: 0%;
+  }
+
+  100% {
+    height: 30%;
+  }
+}
+
+
+
+/* FloorPlans */
+/* FloorPlans.css */
+.preview-container {
+  background-color: #f8f9fa;
+  border-radius: 0.5rem;
+  min-height: 500px;
+  position: relative;
+}
+
+.file-tabs .nav-link {
+  color: #495057;
+  font-weight: 600;
+  border: none;
+  padding: 0.75rem 1.5rem;
+}
+
+.file-tabs .nav-link.active {
+  background-color: #2c3e50;
+  color: white;
+}
+
+.preview-loading {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.preview-iframe {
+  border: none;
+  width: 100%;
+  height: 500px;
+}
+
+.unsupported-file {
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+/* Amenity Image */
+/* Property tab */
+
+/* Ensure sections have proper spacing */
+.section-content {
+  min-height: 600px;
+  scroll-margin-top: 120px;
+}
+
+/* Smooth transitions for tab changes */
+.nav-tabs-custom .nav-link {
+  transition: all 0.3s ease;
+}
+
+/* Specification Cards Grid - Updated */
+.spec-sections-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .spec-sections-grid {
+    grid-template-columns: repeat(3, 1fr);
+    align-items: start; /* Align sections to the top */
+  }
+}
+
+.spec-section {
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 0; /* Remove bottom margin for grid layout */
+}
+
+/* Keep all existing styles below exactly as they were */
+.specification-wrapper {
+  font-family: "Arial", sans-serif;
+  padding: 4rem 0;
+}
+
+.specification-container {
+  max-width: 90%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+/* Header Styles */
+.spec-title {
+  font-size: 2.25rem;
+  font-weight: 800;
+  text-align: center;
+  position: relative;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.spec-title_after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: var(--header-text-color);
+  margin: 1rem auto 0;
+}
+
+.spec-subtitle {
+  font-size: 16px;
+  font-weight: 400;
+  color: #555;
+  margin-top: 0;
+}
+
+/* Features List */
+.features-list {
+  margin: 10px 0;
+  width: max-content;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-item span {
+  margin-right: 0.5rem;
+  display: inline-block;
+}
+
+.feature-item {
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-weight: 500;
+}
+
+/* Brochure Card with Background */
+.brochure-card {
+  padding: 40px 30px;
+  text-align: center;
+  margin-top: 40px;
+  border-radius: 8px;
+  width: 100%;
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+}
+
+.journey-text {
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.brochure-content {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.brochure-desc {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.download-btn {
+  background: #000;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 4px;
+}
+
+.download-btn:hover {
+  background: #333;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.price-heading span {
+  background: var(--price-color);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 500;
+}
+
+.slick-prev {
+  left: 0px;
+}
+
+.slick-next {
+  right: 0px;
+}
+
+.slick-dots li.slick-active button::after {
+  content: "";
+  width: 10px;
+  height: 10px;
+  background-color: #32debd;
+  display: block;
+  flex-shrink: 0;
+  border-radius: 50%;
+  top: 4px;
+  position: absolute;
+}
+
+.slick-dots li button {
+  position: absolute;
+  bottom: 3px;
+}
+
+/* Specification Styles */
+.specification-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.spec-header {
+  margin-bottom: 1rem;
+}
+
+.spec-subtitle {
+  font-size: 1.2rem;
+  letter-spacing: 0.3rem;
+  color: #666;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+.spec-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  margin-bottom: 2rem;
+}
+
+.spec-title_after {
+  content: "";
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: linear-gradient(to right, #ffc107, #ff6b00);
+}
+
+
+.spec-section-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #222;
+  border-left: 4px solid #1F51FF;
+  padding-left: 0.75rem;
+  text-transform: uppercase;
+}
+
+.spec-items-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+.spec-item_details {
+  display: flex;
+  flex-direction: column;
+}
+.spec-details {
+  padding: 2rem;
+}
+
+.spec-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  background-color: #fff;
+  padding: 1.25rem 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.spec-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.spec-item-name {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1F51FF;
+  margin-bottom: 0.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05rem;
+}
+
+.spec-item-category {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  text-transform: capitalize;
+}
+.spec-item svg {
+  font-size: 1.5rem;
+  color: #1F51FF;
+}
+
+/* Brochure Card Styles */
+.brochure-card {
+  padding: 0;
+  overflow: hidden;
+  margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+  .spec-title {
+    font-size: 2rem;
+  }
+  
+  .spec-items-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* #### Map Section #### */
+
+.mapFilter {
+  width: 280px;
+  border-right: 1px solid #ccc;
+  padding: 1rem;
+  background-color: #f7f8fa;
+  border-radius: 0 10px 10px 0;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+}
+
+@media screen and (max-width: 1199px) {
+  .visual-showcase h2 {
+    font-size: 32px;
+  }
+  .rounded-pill {
+    font-size: 13px;
+  }
+}
+@media (max-width: 767px) {
+  .amenities-grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 6px;
+  }
+
+  .amenity-card {
+    padding: 10px 12px;
+  }
+
+  .slider-item img {
+    height: 250px;
+  }
+  .img-fluid {
+    height: 250px;
+  }
+   .MapsMain {
+    flex-direction: column;
+  }
+  .mapFilter {
+    width: 100%;
+  }
+  /* Responsive adjustments */
+  .nav-tabs-custom .nav-link {
+    padding: 8px 12px;
+    font-size: 0.85rem;
+  }
+
+  .description-box {
+    padding: 15px;
+  }
+
+  .brochure-btn {
+    padding: 8px 15px;
+    font-size: 0.9rem;
+  }
+
+  .nav-tabs-custom-container {
+    padding: 10px 0;
+    justify-content: flex-start;
+    overflow-x: auto;
+  }
+
+  .nav-tabs-custom {
+    padding: 0 15px;
+  }
+
+  /* .slider-item img {
+    height: 200px;
+  } */
+}
+@media screen and (max-width: 576px) {
+  .gallerySecondRow{
+    height:unset !important;
+  }
+}
+@media screen and (max-width: 420px) {
+  .rounded-pill {
+    font-size: 10px;
+  }
+  .amenities-slider-wrapper .card {
+    height: 350px !important;
+  }
+  .PropertyDescription{
+    flex-direction: column-reverse;
+  }
+  .visual-showcase h2 {
+    font-size: 25px;
+}
+}
+
+
+/* #######2222222 */
+/* Share Icon Circle Styles */
+.share-icon-circle {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.share-icon-circle:hover {
+  transform: scale(1.1) translateY(-2px);
+}
+
+/* Share options animation */
+.share-options {
+  animation: slideInDown 0.3s ease-out;
+}
+
+@keyframes slideInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.share-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}

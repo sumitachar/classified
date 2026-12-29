@@ -1,0 +1,81 @@
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+.animate-pulse {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+/* Skeleton Loading Styles */
+.skeleton-card-wrapper {
+  padding: 8px;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .skeleton-card-wrapper {
+    width: 50%;
+  }
+}
+
+@media (min-width: 768px) {
+  .skeleton-card-wrapper {
+    width: 33.333%;
+  }
+}
+
+@media (min-width: 1024px) {
+  .skeleton-card-wrapper {
+    width: 25%;
+  }
+}
+
+.skeleton-card {
+  animation: pulse 1.5s infinite;
+  background-color: #f5f5f5;
+  border-radius: 12px;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  padding: 12px;
+}
+
+.skeleton-image {
+  background-color: #e0e0e0;
+  border-radius: 8px;
+  height: 160px;
+  margin-bottom: 16px;
+}
+
+.skeleton-title {
+  background-color: #e0e0e0;
+  border-radius: 4px;
+  height: 16px;
+  margin-bottom: 12px;
+  width: 75%;
+}
+
+.skeleton-text-line {
+  background-color: #eeeeee;
+  border-radius: 4px;
+  height: 12px;
+  margin-bottom: 8px;
+}
+
+.skeleton-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}

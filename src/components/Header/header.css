@@ -1,0 +1,352 @@
+.clasifiednavbar {
+  background: var(--navbar-gradient);
+  box-shadow: 0px 0px 6px var(--shadow-color);
+}
+
+/* .classified-heading {
+  color: #ffffffdf; 
+  text-shadow: 0 0 8px rgba(20, 17, 1, 0.5);
+  font-weight: 700;
+} */
+
+.classified-heading {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--classified-heading);
+}
+
+.classified-heading span {
+  position: relative;
+  display: inline-block;
+  animation: floatShadow 2s infinite ease-in-out;
+  text-shadow: 1px 1px 0 #111, 2px 2px 0 #222, 3px 3px 0 #333;
+  transition: transform 0.3s ease;
+}
+
+/* Optional: staggered animation */
+.classified-heading span:nth-child(odd) {
+  animation-delay: 0.1s;
+}
+
+.classified-heading span:nth-child(even) {
+  animation-delay: 0.2s;
+}
+
+.nav-link {
+  color: var(--nav-link-text-color) !important;
+  padding: 10px 15px;
+  font-weight: 700;
+  border: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  /* font-size: 1rem; */
+}
+@media screen and (max-width: 1399px) {
+  .main_header img.h-100 {
+    max-width: 55px;
+  }
+
+  .main_header h3.classified-heading span {
+    font-size: 22px;
+  }
+
+  .main_header .SiteVisit {
+    padding: 7px 8px;
+    font-size: 1rem;
+  }
+
+  .main_header .style__postContainer {
+    width: 9rem;
+  }
+}
+@media only screen and (max-width: 1199px) {
+  .main_header img.h-100 {
+    max-width: 50px;
+  }
+
+  .classified-heading {
+    gap: 3px;
+    font-size: 1rem;
+  }
+
+  .main_header h3.classified-heading span {
+    font-size: 18px;
+  }
+
+  /* .main_header .SiteVisit {
+    padding: 7px 8px;
+    font-size: 0.rem;
+  } */
+
+  .nav-tabs .nav-item .nav-link.active,
+  .navbar-nav .nav-item.active .nav-link {
+    font-size: 0.9rem;
+  }
+
+  .main_header .style__postContainer {
+    width: 7.9rem;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .classified-heading {
+    font-size: 1.4rem;
+  }
+  .nav-link {
+    font-size: 0.8rem;
+  }
+  .nav-tabs .nav-item .nav-link.active,
+  .navbar-nav .nav-item.active .nav-link {
+    font-size: 0.9rem;
+  }
+  .SiteVisit {
+    font-size: 0.9rem ;
+  }
+  .style__postContainer {
+    font-size: 8rem;
+  }
+  .SiteVisit{
+    animation: none !important;
+  }
+  .menu-content{
+    max-width: 300px;
+  }
+}
+
+
+@media screen and (max-width: 767.98px) {
+  .classified-heading {
+    font-size: 1.2rem;
+  }
+}
+
+/* Animation keyframes */
+@keyframes floatShadow {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+    text-shadow: 1px 1px 0 #111, 2px 2px 0 #222, 3px 3px 0 #333;
+  }
+
+  50% {
+    transform: translateY(-5px) scale(1.05);
+    text-shadow: 2px 2px 3px #212529, 4px 4px 6px #001219;
+  }
+}
+
+.style__postContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 10rem;
+  height: 32px;
+  background: #fff;
+  border: 1px solid #e5f3fd;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.style__post {
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 20px;
+  color: #041533;
+  margin-right: 6px;
+  margin-top: -2px;
+}
+
+.fre__outerwrap {
+  background-color: #219653;
+  padding: 4px 6px;
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 10px;
+  border-radius: 3px;
+  color: #fff;
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+}
+
+.fre__innerwrap {
+  width: 120%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: -100%;
+  transform: skewX(-20deg);
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(255, 255, 255, 0.5) 50%,
+    transparent 100%
+  );
+  animation: fre__backplay 2s linear infinite;
+}
+
+@keyframes fre__backplay {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.menu-list li a,
+.menu-list li.SiteVisit {
+  /* padding: 0.25rem 0; */
+  display: block;
+}
+.menu-list li.active a {
+  font-weight: bold; /* Match navbar .active style */
+  color: black;
+  background-color: rgb(168, 167, 167);
+}
+.SiteVisit {
+  padding: 7px 12px;
+  border-radius: 2px;
+  background: var(
+    --gradient-golden
+  ); /* Replace with your own CSS variable or color */
+  cursor: pointer;
+  color: #000;
+  font-weight: 400;
+  display: inline-block;
+  text-decoration: none;
+  animation: dugdugiTilt 5s ease-in-out infinite;
+  transform-origin: center; /* Rotate around center */
+  transition: box-shadow 0.5s ease;
+  font-size: 1rem;
+}
+
+
+/* Optional Hover Shadow */
+.SiteVisit:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Sidebar Menu Styles */
+.sidebar-menu {
+  backdrop-filter: blur(10px);
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  background: var(--navbar-gradient);
+  box-shadow: -2px 0 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+  transition: right 0.3s ease-in-out;
+}
+
+.sidebar-menu.open {
+  right: 0;
+}
+
+.sidebar-menu .close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #333;
+}
+
+.sidebar-menu .menu-content {
+  padding: 60px 20px;
+  max-width: 300px;
+}
+
+.sidebar-menu .menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu .menu-list li {
+  margin: 15px 0;
+  position: relative; /* Required for ::after positioning */
+}
+
+.sidebar-menu .menu-list li a,
+.sidebar-menu .menu-list li.SiteVisit {
+  color: #333;
+  text-decoration: none;
+  font-size: 18px;
+  display: block;
+  padding: 10px;
+  transition: color 0.2s;
+}
+
+.sidebar-menu .menu-list li a:hover {
+  background: var(--navbar-active-gradient-color);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* .sidebar-menu .menu-list li a:hover::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 100%;
+  background: var(--navbar-active-gradient-color);
+  border-radius: 2px;
+} */
+
+/* Active item style */
+.sidebar-menu .menu-list li.active a {
+  font-weight: bold;
+  color: black;
+  background-color: rgb(168, 167, 167);
+}
+
+/* SiteVisit Button Style */
+.sidebar-menu .menu-list li.SiteVisit {
+  padding: 7px 12px;
+  border-radius: 2px;
+  background: var(--gradient-golden);
+  cursor: pointer;
+  color: #000;
+  font-weight: 400;
+  display: inline-block;
+  text-decoration: none;
+  animation: dugdugiTilt 5s ease-in-out infinite;
+  transform-origin: center;
+  transition: box-shadow 0.5s ease;
+  font-size: 1rem;
+}
+
+.sidebar-menu .menu-list li.SiteVisit:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Prevent scrolling when sidebar is open */
+body.sidebar-open {
+  overflow: hidden;
+}
+
+/* Dugdugi-style left-right tilt animation */
+@keyframes dugdugiTilt {
+  0% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-5deg);
+  }
+  50% {
+    transform: rotate(5deg);
+  }
+  75% {
+    transform: rotate(-5deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}

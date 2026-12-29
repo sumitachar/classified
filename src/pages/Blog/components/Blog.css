@@ -1,0 +1,111 @@
+/* Main layout structure */
+.container.my-5 {
+  position: relative;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-lg-8 {
+  order: 1;
+  width: 66.666667%;
+}
+
+.col-lg-4 {
+  order: 2;
+  width: 33.333333%;
+}
+
+/* Related posts container */
+.related-posts-container {
+  position: sticky;
+  bottom: 0;
+  height: fit-content;
+  margin-top: auto;
+}
+
+/* Card styling */
+.card {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Responsive behavior */
+@media (max-width: 991.98px) {
+  .col-lg-8,
+  .col-lg-4 {
+    width: 100%;
+  }
+  
+  .col-lg-8 {
+    order: 1;
+  }
+  
+  .col-lg-4 {
+    order: 2;
+    margin-top: 30px;
+  }
+  
+  .related-posts-container {
+    position: relative;
+  }
+}
+
+/* Ensure the main content and sidebar have proper spacing */
+.post-content {
+  padding-right: 20px;
+}
+
+/* Related posts scroll container */
+.related-posts-scroll {
+  max-height: calc(100vh - 200px);
+  overflow-y: scroll;
+  padding-right: 10px;
+}
+
+/* Custom scrollbar for related posts */
+.related-posts-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.related-posts-scroll::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.related-posts-scroll::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+}
+
+.related-posts-scroll::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+.recent_post{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height:5rem;
+
+}
+.card-img-top{
+    width:5rem;
+    height:100%;
+    border-radius: 2px;
+}
+.card-body{
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,52 @@
+/* variables.css */
+:root {
+  /* --primary-color: #3498db; */
+  /* --secondary-color: #2ecc71; */
+  --button-text-color: #fffbfb;
+  --button-color: #343a40;
+  --secondary-button-color: #e9ecef;
+  --secondary-button-text-color: #081c15;
+  --button-border-color: #081c15;
+  --text-color: #181a1d;
+  --secondary-text-color: #ffffff;
+  --secondary-background-color: #ebf2fa;
+  --background-color: #fbfefb;
+  --navbar-gradient: linear-gradient(
+    135deg,
+    #f5f5f5,
+    /* Soft silver highlight */ #e0e0e0,
+    /* Light silver */ #c0c0c0,
+    /* Core silver tone */ #a0a0a0,
+    /* Metallic depth */ #e6e6e6,
+    /* Light highlight */ #ffffff /* Bright silver shine */
+  );
+  --highlight-header-bg-color: #f9b500;
+  --highlighted-header-text-color: #fdfdfd;
+  --header-text-color: #495057;
+  --nav-link-active-bg: #ffffff;
+  --nav-link-active-secondary-bg: #dee2e6;
+  --nav-link-text-color: #343a40;
+  --gradient-golden: linear-gradient(
+    -45deg,
+    #a9801f,
+    #d7bd7c,
+    #a9801f,
+    #d7bd7c
+  );
+  --price-color:linear-gradient(
+    -45deg,
+    #efaa0a,
+    #d7bd7c,
+    #fabd2c,
+    #aa8004
+  );
+  --navbar-active-gradient-color:linear-gradient(to right, #7a0505, #ff6666);
+  --classified-heading: #ffffff;
+  --tablinks-bg-color: #ffffff;
+  --tablinks-bg-active-color: #495057;
+  --proximity-bg-color:#adb5bd;
+  --shadow-color:#495057;
+  --disable-bg-color:#495057;
+  --soft-border-color:#96a0a9;
+  --card-bg-color:#ffffff;
+}
